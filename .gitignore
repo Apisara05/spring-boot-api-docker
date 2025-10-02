@@ -31,3 +31,8 @@ build/
 
 ### VS Code ###
 .vscode/
+
+cd d:\spring-boot-api-docker
+git init
+git add .
+git commit -m "Initial commit"
